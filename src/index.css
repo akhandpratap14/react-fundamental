@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+
+.search-main-div{
+    color: white;
+    align-items: center;
+}
+
+
+.search-input{
+    border: 1px solid white;
+    width: 500px;
+    margin: 5px;
+    padding: 10px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    color: white;
+    outline: none;
+}
+
+.suggestion-container {
+    width: 500px;
+    max-height: 500px;
+    overflow-y: scroll;
+    border: 1px solid white;
+    margin: 5px;
+    padding: 10px;
+}
+
+.recipe-box{
+    color: white;
+}
+
